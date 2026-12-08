@@ -1,0 +1,29 @@
+{
+  "name": "sunwin-tx-server",
+  "version": "1.0.0",
+  "description": "Sunwin Tài Xỉu WebSocket collector + REST API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "login": "node index.js --login",
+    "refresh": "node index.js --refresh",
+    "auth-only": "node index.js --auth-only"
+  },
+  "keywords": [
+    "sunwin",
+    "taixiu",
+    "websocket",
+    "express",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "ws": "^8.18.0"
+  }
+}
